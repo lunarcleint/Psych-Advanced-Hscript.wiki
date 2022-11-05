@@ -43,6 +43,20 @@
 - `function remove(obj:FlxBasic)` A shortcut to [FlxG.state.remove(obj)](https://api.haxeflixel.com/flixel/FlxG.html#state).
 - `function colorFromRGB(Red:Int, Green:Int, Blue:Int, Alpha:Int = 255)` A shortcut to [FlxColor.fromRGB(Red, Green, Blue, Alpha)](https://api.haxeflixel.com/flixel/util/FlxColor.html#fromRGB).
 - `function colorFromString(str:String)` A shortcut to [FlxColor.fromString(str)](https://api.haxeflixel.com/flixel/util/FlxColor.html#fromString).
+### FNF's Classes
+- `ClientPrefs` A shortcut to the [ClientPrefs Class](https://github.com/lunarcleint/Psych-Advanced-Hscript/blob/master/source/data/ClientPrefs.hx).
+- `WeekData` A shortcut to the [WeekData Class](https://github.com/lunarcleint/Psych-Advanced-Hscript/blob/master/source/data/WeekData.hx).
+- `Highscore` A shortcut to the [Highscore Class](https://github.com/lunarcleint/Psych-Advanced-Hscript/blob/master/source/data/Highscore.hx).
+- `StageData` A shortcut to the [StageData Class](https://github.com/lunarcleint/Psych-Advanced-Hscript/blob/master/source/data/StageData.hx).
+- `Paths` A shortcut to the [Paths Class](https://github.com/lunarcleint/Psych-Advanced-Hscript/blob/master/source/data/Paths.hx).
+- `Song` A shortcut to the [Song Class](https://github.com/lunarcleint/Psych-Advanced-Hscript/blob/master/source/song/Song.hx).
+- `Section` A shortcut to the [Section Class](https://github.com/lunarcleint/Psych-Advanced-Hscript/blob/master/source/song/Section.hx).
+- `Conductor` A shortcut to the [Conductor Class](https://github.com/lunarcleint/Psych-Advanced-Hscript/blob/master/source/song/Conductor.hx).
+- `Note` A shortcut to the [Note Class](https://github.com/lunarcleint/Psych-Advanced-Hscript/blob/master/source/objects/Note.hx).
+- `StrumNote` A shortcut to the [StrumNote Class](https://github.com/lunarcleint/Psych-Advanced-Hscript/blob/master/source/objects/StrumNote.hx).
+- `NoteSplash` A shortcut to the [NoteSplash Class](https://github.com/lunarcleint/Psych-Advanced-Hscript/blob/master/source/objects/NoteSplash.hx).
+- `Character` A shortcut to the [Character Class](https://github.com/lunarcleint/Psych-Advanced-Hscript/blob/master/source/objects/Character.hx).
+- `Boyfriend` A shortcut to the [Boyfriend Class](https://github.com/lunarcleint/Psych-Advanced-Hscript/blob/master/source/objects/Boyfriend.hx).
 ### Game/PlayState: Classes, Variables, and Functions (Added When in PlayState)
 #### Classes
 - `PlayState` A shortcut to [PlayState's Current Instance](https://github.com/lunarcleint/Psych-Advanced-Hscript/blob/master/source/states/game/PlayState.hx#L255).
@@ -54,13 +68,38 @@
 - `var camHUD:FlxCamera` A shortcut to PlayStates's camHUD.
 - `var camOther:FlxCamera` A shortcut to PlayStates's camOther.
 - `var camFollow:FlxPoint` A shortcut to PlayStates's camFollow.
-- `var :` A shortcut to PlayStates's .
-- `var :` A shortcut to PlayStates's .
-- `var :` A shortcut to PlayStates's .
-- `var :` A shortcut to PlayStates's .
-- `var :` A shortcut to PlayStates's .
-- `var :` A shortcut to PlayStates's .
-- `var :` A shortcut to PlayStates's .
+- `var camFollowPos:FlxObject` A shortcut to PlayStates's camFollowPos.
+- `var boyfriend:Boyfriend` A shortcut to PlayStates's boyfriend.
+- `var dad:Character` A shortcut to PlayStates's dad.
+- `var gf:Character` A shortcut to PlayStates's gf.
+- `var boyfriendGroup:FlxSpriteGroup` A shortcut to PlayStates's boyfriendGroup.
+- `var dadGroup:FlxSpriteGroup` A shortcut to PlayStates's dadGroup.
+- `var gfGroup:FlxSpriteGroup` A shortcut to PlayStates's gfGroup.
+- `var notes:FlxTypedGroup<Note>` A shortcut to PlayStates's notes.
+- `var strumLineNotes:FlxTypedGroup<StrumNote>` A shortcut to PlayStates's strumLineNotes.
+- `var playerStrums:FlxTypedGroup<StrumNote>` A shortcut to PlayStates's playerStrums.
+- `var opponentStrums:FlxTypedGroup<StrumNote>` A shortcut to PlayStates's opponentStrums.
+- `var unspawnNotes:Array<Note>` A shortcut to PlayStates's unspawnNotes.
 #### Functions
+- `function ()` Called when PlayState's  is called.
+- `function ()` Called when PlayState's  is called.
+- `function ()` Called when PlayState's  is called.
+- `function ()` Called when PlayState's  is called.
+- `function ()` Called when PlayState's  is called.
+- `function ()` Called when PlayState's  is called.
+- `function ()` Called when PlayState's  is called.
+- `function ()` Called when PlayState's  is called.
+- `function ()` Called when PlayState's  is called.
+- `function ()` Called when PlayState's  is called.
+- `function ()` Called when PlayState's  is called.
+- `function ()` Called when PlayState's  is called.
+- `function ()` Called when PlayState's  is called.
+- `function ()` Called when PlayState's  is called.
+- `function ()` Called when PlayState's  is called.
+- `function ()` Called when PlayState's  is called.
+- `function ()` Called when PlayState's  is called.
+- `function ()` Called when PlayState's  is called.
+- `function ()` Called when PlayState's  is called.
+- `function ()` Called when PlayState's  is called.
 
  
