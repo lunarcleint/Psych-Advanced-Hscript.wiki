@@ -81,25 +81,27 @@
 - `var opponentStrums:FlxTypedGroup<StrumNote>` A shortcut to PlayStates's opponentStrums.
 - `var unspawnNotes:Array<Note>` A shortcut to PlayStates's unspawnNotes.
 #### Functions
-- `function ()` Called when PlayState's  is called.
-- `function ()` Called when PlayState's  is called.
-- `function ()` Called when PlayState's  is called.
-- `function ()` Called when PlayState's  is called.
-- `function ()` Called when PlayState's  is called.
-- `function ()` Called when PlayState's  is called.
-- `function ()` Called when PlayState's  is called.
-- `function ()` Called when PlayState's  is called.
-- `function ()` Called when PlayState's  is called.
-- `function ()` Called when PlayState's  is called.
-- `function ()` Called when PlayState's  is called.
-- `function ()` Called when PlayState's  is called.
-- `function ()` Called when PlayState's  is called.
-- `function ()` Called when PlayState's  is called.
-- `function ()` Called when PlayState's  is called.
-- `function ()` Called when PlayState's  is called.
-- `function ()` Called when PlayState's  is called.
-- `function ()` Called when PlayState's  is called.
-- `function ()` Called when PlayState's  is called.
-- `function ()` Called when PlayState's  is called.
+- `function startCountdown()` Called when PlayState's startCountdown is called, you can use `return ScriptReturn.PAUSE` to stop the function.
+- `function create()` Called when the end of PlayState's create (createPost).
+- `function countdownTick(tick:Int)` Called when a count down tick happens.
+- `function updateScore(missed:Bool)` Called when PlayState's updateScore is called.
+- `function songStart()` Called when PlayState's startSong is called.
+- `function eventEarlyTrigger()` Called when PlayState's eventEarlyTrigger is called, return the amount of time (miliseconds) you want a event to be early by.
+- `function resume()` Called when PlayState resumes the game.
+- `function pause()` Called when PlayState pauses the game, you can use `return ScriptReturn.PAUSE` to stop the function.
+- `function spawnNote(note:Note)` Called when PlayState creates a note.
+- `function updatePost(elapsed:Float)` Called at the end of PlayState's update.
+- `function gameOver()` Called when PlayState sends player to game over, you can use `return ScriptReturn.PAUSE` to stop the function.
+- `function event(name:String, val1:Dynamic, val2:Dynamic)` Called when PlayState's triggerEventNote is called.
+- `function endSong()` Called when PlayState's endSong is called, you can use `return ScriptReturn.PAUSE` to stop the function.
+- `function ghostTap(key:Int)` Called when PlayState's detects a ghostTap.
+- `function noteMiss(note:Note)` Called when PlayState's noteMiss is called.
+- `function noteMissPress(dir:Int)` Called when PlayState's noteMissPress is called.
+- `function opponentNoteHit(note:Note)` Called when PlayState's opponentNoteHit is called.
+- `function goodNoteHit(note:Note)` Called when PlayState's goodNoteHit is called.
+- `function stepHit(step:Int)` Called when PlayState's stepHit is called.
+- `function beatHit(beat:Int)` Called when PlayState's beatHit is called.
+- `function recalculateRating()` Called when PlayState's  is called, you can use `return ScriptReturn.PAUSE` to stop the function.
+- **OVERRIDE** `function add(obj:FlxBasic, ?front:Bool = false)` Adds a object behind the characters, use front to add on top.
 
  
