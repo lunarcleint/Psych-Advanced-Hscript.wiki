@@ -48,15 +48,19 @@
 - `PlayState` A shortcut to [PlayState's Current Instance](https://github.com/lunarcleint/Psych-Advanced-Hscript/blob/master/source/states/game/PlayState.hx#L255).
 #### Variables
 - `var curStep:Int` A shortcut to PlayStates's curStep.
-- `var :Int` A shortcut to [PlayStates's ]().
-- `var :Int` A shortcut to [PlayStates's ]().
-- `var :Int` A shortcut to [PlayStates's ]().
-- `var :Int` A shortcut to [PlayStates's ]().
-- `var :Int` A shortcut to [PlayStates's ]().
-- `var :Int` A shortcut to [PlayStates's ]().
-- `var :Int` A shortcut to [PlayStates's ]().
-- `var :Int` A shortcut to [PlayStates's ]().
-- `var :Int` A shortcut to [PlayStates's ]().
+- `var curBeat:Int` A shortcut to PlayStates's curBeat.
+- `var bpm:Float` A shortcut to PlayStates's bpm.
+- `var camGame:FlxCamera` A shortcut to PlayStates's camGame.
+- `var camHUD:FlxCamera` A shortcut to PlayStates's camHUD.
+- `var camOther:FlxCamera` A shortcut to PlayStates's camOther.
+- `var camFollow:FlxPoint` A shortcut to PlayStates's camFollow.
+- `var :` A shortcut to PlayStates's .
+- `var :` A shortcut to PlayStates's .
+- `var :` A shortcut to PlayStates's .
+- `var :` A shortcut to PlayStates's .
+- `var :` A shortcut to PlayStates's .
+- `var :` A shortcut to PlayStates's .
+- `var :` A shortcut to PlayStates's .
 #### Functions
 
  
