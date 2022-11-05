@@ -5,6 +5,8 @@
 - `function update(elapsed:Float)` A function that is called every frame.
 - `function trace(_)` This function will trace any objects you put in it, `trace("hi", "t") //prints hi,t`
 - `function import(path:String, ?as:Null<String>)` Will import as the haxe function would work (EXCULDES ABSTRACTS LIKE FLXCOLOR).
+-`function addScript(scriptName:String):Dynamic` This will add any script in `scripts/`, this functions also returns `getScript(scriptName)`
+- `function getScript(scriptName:String):Dynamic` This will give the script's local functions and variables as a [Dynamic](https://haxe.org/manual/types-dynamic.html) object.
 ### Haxe Classes (Added By Default)
 - `Std` A shortcut to the [Std Class](https://api.haxe.org/Std.html).
 - `Type` A shortcut to the [Type Class](https://api.haxe.org/Type.html).
