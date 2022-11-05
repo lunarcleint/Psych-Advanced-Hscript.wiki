@@ -10,6 +10,7 @@ A script is a file with [hscript](https://github.com/HaxeFoundation/hscript) cod
 - [metadata](https://haxe.org/manual/lf-metadata.html)
 ## Default packages and Functions 
 #### Script Functions (Added By Default)
+- `var name:String` This will either be the file name, or "stage" if its a stage.
 - `function new()` Called when script is created.
 - `function destroy()` Called when script is destroyed.
 - `function update(elapsed:Float)` A function that is called every frame.
