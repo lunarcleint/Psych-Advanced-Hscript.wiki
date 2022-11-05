@@ -9,15 +9,17 @@ A script is a file with [hscript](https://github.com/HaxeFoundation/hscript) cod
 - [typedefs](https://haxe.org/manual/type-system-typedef.html)
 - [metadata](https://haxe.org/manual/lf-metadata.html)
 ## Default packages and Functions 
-#### Default Script Variables (These are added on every script)
+#### Script Functions (Added By Default)
 - `function new()` Called when script is created.
 - `function destroy()` Called when script is destroyed.
 - `function update(elapsed:Float)` A function that is called every frame.
 - `function trace(_)` This function will trace any objects you put in it, `trace("hi", "t") //prints hi,t`
-- `function import(path:String, ?as:Null<String>)` Will import as the haxe function would work (EXCULDES ABSTRACTS LIKE FLXCOLOR)
+- `function import(path:String, ?as:Null<String>)` Will import as the haxe function would work (EXCULDES ABSTRACTS LIKE FLXCOLOR).
 - `function addScript(scriptName:String):Dynamic` This will add any script in `scripts/`, this functions also returns `getScript(scriptName)`
 - `function getScript(scriptName:String):Dynamic` This will give the script's local functions and variables as a [Dynamic](https://haxe.org/manual/types-dynamic.html) object.
 - `ScriptReturn` a shortcut to the enum [ScriptReturn](https://github.com/lunarcleint/Psych-Advanced-Hscript/blob/master/source/script/Script.hx#L17-L21)
+ 
+See more on Preset Variables: [Script API 1: All Preset Variables](https://github.com/lunarcleint/Psych-Advanced-Hscript/wiki/Script-API-1:-All-Preset-Variables)
 
 ## Running a Script
 There are 4 types of scripts you can run:
