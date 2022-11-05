@@ -16,7 +16,7 @@ A script is a file with [hscript](https://github.com/HaxeFoundation/hscript) cod
 - `function trace(_)` This function will trace any objects you put in it, `trace("hi", "t") //prints hi,t`
 - `function import(path:String, ?as:Null<String>)` Will import as the haxe function would work (EXCULDES ABSTRACTS LIKE FLXCOLOR)
 - `function addScript(scriptName:String):Dynamic` This will add any script in `scripts/`, this functions also returns `getScript(scriptName)`
-- `function getScript(scriptName:String):Dynamic` This will give the script's local functions as a [Dynamic](https://haxe.org/manual/types-dynamic.html) object.
+- `function getScript(scriptName:String):Dynamic` This will give the script's local functions and variables as a [Dynamic](https://haxe.org/manual/types-dynamic.html) object.
 - `ScriptReturn` a shortcut to the enum [ScriptReturn](https://github.com/lunarcleint/Psych-Advanced-Hscript/blob/master/source/script/Script.hx#L17-L21)
 
 ## Running a Script
