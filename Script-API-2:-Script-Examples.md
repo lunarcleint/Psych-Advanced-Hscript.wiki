@@ -71,7 +71,7 @@ function update(elapsed:Float)
 		boyfriend.x = defaultBfPos.x + 60 * Math.sin((currentBeat * 0.35) * Math.PI);
 		boyfriend.y = defaultBfPos.y + 60 * Math.cos((currentBeat * 0.35) * Math.PI);
 
-		PlayState.moveCameraSection();
+		PlayState.instance.moveCameraSection();
 	}
 }
 
