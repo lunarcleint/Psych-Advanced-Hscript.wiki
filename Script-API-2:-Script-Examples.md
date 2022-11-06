@@ -28,6 +28,24 @@ function new()
 	trace(json); // { fr => 4, test => 3 }
 }
 ```
+#### Adding and getting a script:
+- util.hx:
+```haxe
+var someUtilVar:String = "Hello! :))";
+
+function someUtilFunc(a, b):Int {
+    return a + b;
+}
+```
+- script.hx:
+```haxe
+addScript("Util");
+
+var util = getScript("Util");
+
+trace(util.someUtilFunc(1,1)); // prints 2
+trace(util.someUtilVar); // prints Hello! :))
+```
 #### Boyfriend goes fucking insane 
 ```haxe
 //
