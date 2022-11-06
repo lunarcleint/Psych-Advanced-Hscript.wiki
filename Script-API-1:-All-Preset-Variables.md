@@ -62,7 +62,7 @@
 - `Boyfriend` A shortcut to the [Boyfriend Class](https://github.com/lunarcleint/Psych-Advanced-Hscript/blob/master/source/objects/Boyfriend.hx).
 ### Game/PlayState: Classes, Variables, and Functions (Added When in PlayState)
 #### Classes
-- `PlayState` A shortcut to [PlayState's Current Instance](https://github.com/lunarcleint/Psych-Advanced-Hscript/blob/master/source/states/game/PlayState.hx#L255).
+- `PlayState` A shortcut to the [PlayState Class](https://github.com/lunarcleint/Psych-Advanced-Hscript/blob/master/source/states/game/PlayState.hx). Please note that this is not the current instance of Playstate, for that use `PlayState.instance`.
 #### Variables
 - `var curStep:Int` A shortcut to PlayStates's curStep.
 - `var curBeat:Int` A shortcut to PlayStates's curBeat.
