@@ -39,9 +39,9 @@ function someUtilFunc(a, b):Int {
 ```
 - script.hx:
 ```haxe
-addScript("Util");
+addScript("util");
 
-var util = getScript("Util");
+var util = getScript("util");
 
 trace(util.someUtilFunc(1,1)); // prints 2
 trace(util.someUtilVar); // prints Hello! :))
