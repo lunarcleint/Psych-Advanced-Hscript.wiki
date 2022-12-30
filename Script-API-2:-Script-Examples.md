@@ -50,34 +50,28 @@ trace(util.someUtilVar); // prints Hello! :))
 ```haxe
 //
 import("flixel.addons.effects.FlxTrail");
-import("flixel.math.FlxPoint");
+
 
 var trail:FlxTrail = null;
-var defaultBfPos:FlxPoint = null;
+var defaultBfPos:Array<Int> = null;
 
 function create()
 {
 	trail = new FlxTrail(boyfriend, null, 32, bpm / 4, 0.3, 0.01);
 	boyfriendGroup.insert(boyfriendGroup.members.indexOf(boyfriend), trail);
 
-	defaultBfPos = FlxPoint.get(boyfriend.x, boyfriend.y);
+	defaultBfPos = [
+		boyfriend.x,
+		boyfriend.y
+	];
 }
 
 function update(elapsed:Float)
 {
-	if (defaultBfPos != null)
-	{
-		var currentBeat = (Conductor.songPosition / 1000) * (bpm / 60);
-		boyfriend.x = defaultBfPos.x + 60 * Math.sin((currentBeat * 0.35) * Math.PI);
-		boyfriend.y = defaultBfPos.y + 60 * Math.cos((currentBeat * 0.35) * Math.PI);
-
-		PlayState.instance.moveCameraSection();
-	}
-}
-
-function destroy()
-{
-	if (defaultBfPos != null)
-		defaultBfPos.put();
+	var currentBeat = (Conductor.songPosition / 1000) * (bpm / 60);
+	boyfriend.x = defaultBfPos[0] + 60 * Math.sin((currentBeat * 0.70) * Math.PI);
+	boyfriend.y = defaultBfPos[1] + 60 * Math.cos((currentBeat * 0.70) * Math.PI);
+	
+	PlayState.instance.moveCameraSection();
 }
 ```
